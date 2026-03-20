@@ -1,0 +1,13 @@
+{
+  "itemGroup.behunted": "Example Mod Tab",
+  "block.behunted.example_block": "Example Block",
+  "item.behunted.example_item": "Example Item",
+
+  "behunted.configuration.title": "BeHunted Configs",
+  "behunted.configuration.section.behunted.common.toml": "BeHunted Configs",
+  "behunted.configuration.section.behunted.common.toml.title": "BeHunted Configs",
+  "behunted.configuration.items": "Item List",
+  "behunted.configuration.logDirtBlock": "Log Dirt Block",
+  "behunted.configuration.magicNumberIntroduction": "Magic Number Text",
+  "behunted.configuration.magicNumber": "Magic Number"
+}
